@@ -1,3 +1,7 @@
 __pycache__/
 scorer_results/
 *.pyc
+
+# Virtual environment
+.venv/
+venv/
